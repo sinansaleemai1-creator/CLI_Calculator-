@@ -1,0 +1,3 @@
+# CLI Simple Calculator
+# This project uses only Python standard library (math)
+# No pip packages required
